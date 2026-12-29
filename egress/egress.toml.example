@@ -1,0 +1,13 @@
+[egress]
+allow_direct = false
+timeout = 10.0
+
+[[proxies]]
+host = "127.0.0.1"
+port = 9050
+
+[[proxies]]
+host = "proxy2.example"
+port = 1080
+username = "user"
+password = "pass"

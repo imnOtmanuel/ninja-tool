@@ -1,0 +1,16 @@
+{
+  "allowed_hosts": [
+    "example.com"
+  ],
+  "denied_hosts": [],
+  "ports": [
+    80,
+    443
+  ],
+  "stealth": {
+    "min_delay_sec": 0.5,
+    "max_delay_sec": 1.2,
+    "user_agent": "Mozilla/5.0 (Linux; Android 15) NinjaAudit/1.0"
+  },
+  "notes": "authorization reference \u2014 put your written authorization here"
+}

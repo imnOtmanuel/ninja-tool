@@ -1,0 +1,15 @@
+{
+  "default": {
+    "headers": {
+      "X-API-Key": "replace-me"
+    },
+    "cookies": "session=replace-me"
+  },
+  "hosts": {
+    "app.example.com": {
+      "headers": {
+        "Authorization": "Bearer replace-me"
+      }
+    }
+  }
+}

@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+tools/runs/
+tools/reports/
+tools/data/
+tools/logs/
+tools/feed.jsonl
+tools/attack_feed.jsonl
+tools/config/scope.json
+tools/config/scopes/*.json
+!tools/config/scopes/example.json
+tools/config/kev.json
+egress/*.db
+egress/data/

@@ -1,0 +1,8 @@
+admin:admin
+admin:password
+admin:123456
+root:root
+root:toor
+user:user
+guest:guest
+test:test

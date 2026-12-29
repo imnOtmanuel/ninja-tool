@@ -1,0 +1,53 @@
+{
+  "count": 8,
+  "archives": [
+    {
+      "archive": "20261223_093145.tar.gz.enc",
+      "bytes": 800,
+      "sha256_sidecar": "8788c008d50bf3988cae76b60793ad19f00201dc56d0a77e7aa63863ba0b22d3  20261223_093145.tar.gz.enc",
+      "sha256_actual": "8788c008d50bf3988cae76b60793ad19f00201dc56d0a77e7aa63863ba0b22d3"
+    },
+    {
+      "archive": "20261223_094137.tar.gz.enc",
+      "bytes": 1136,
+      "sha256_sidecar": "98cadfa4f64bf0e455238468ef99648a24c9ecfd6a70ceeafc13bda873f2ed0f  20261223_094137.tar.gz.enc",
+      "sha256_actual": "98cadfa4f64bf0e455238468ef99648a24c9ecfd6a70ceeafc13bda873f2ed0f"
+    },
+    {
+      "archive": "20261223_094417.tar.gz.enc",
+      "bytes": 1136,
+      "sha256_sidecar": "b27af7f73653d001eb4cde7b377e48f3159ccf266e076528847f5cbc697ffd87  20261223_094417.tar.gz.enc",
+      "sha256_actual": "b27af7f73653d001eb4cde7b377e48f3159ccf266e076528847f5cbc697ffd87"
+    },
+    {
+      "archive": "20261223_095009.tar.gz.enc",
+      "bytes": 1120,
+      "sha256_sidecar": "35f35d58ae03663417385b6f560a55396cc4f592ab67a00d5f5c62a9a7f83927  20261223_095009.tar.gz.enc",
+      "sha256_actual": "35f35d58ae03663417385b6f560a55396cc4f592ab67a00d5f5c62a9a7f83927"
+    },
+    {
+      "archive": "20261223_100249.tar.gz.enc",
+      "bytes": 1120,
+      "sha256_sidecar": "3f81331d19ae2d1fba05c2a94fd9835ba7187ec0fa65a287dd96a91640f55491  20261223_100249.tar.gz.enc",
+      "sha256_actual": "3f81331d19ae2d1fba05c2a94fd9835ba7187ec0fa65a287dd96a91640f55491"
+    },
+    {
+      "archive": "20261223_101204_passive.tar.gz.enc",
+      "bytes": 800,
+      "sha256_sidecar": "932a3c0a7d6ccd415ce8e89f75de8312cc8cb7802d0a6b594532489438dfcb49  /root/tools/archives/20261223_101204_passive.tar.gz.enc",
+      "sha256_actual": "932a3c0a7d6ccd415ce8e89f75de8312cc8cb7802d0a6b594532489438dfcb49"
+    },
+    {
+      "archive": "20261226_090205.tar.gz.enc",
+      "bytes": 1152,
+      "sha256_sidecar": "7bc19d233cf4d3b341da7ec40c7eb01ac686046da552139322ff4b4ffef187bb  /root/tools/archives/20261226_090205.tar.gz.enc",
+      "sha256_actual": "7bc19d233cf4d3b341da7ec40c7eb01ac686046da552139322ff4b4ffef187bb"
+    },
+    {
+      "archive": "20261226_091329.tar.gz.enc",
+      "bytes": 1152,
+      "sha256_sidecar": "e468db1c398c96640800490c99045fcfbe28cd363d870efe1ee70d88c1900b24  /root/tools/archives/20261226_091329.tar.gz.enc",
+      "sha256_actual": "e468db1c398c96640800490c99045fcfbe28cd363d870efe1ee70d88c1900b24"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ninja-pentest"
+version = "0.1.0"
+description = "Scope-gated recon + attack pipeline"
+requires-python = ">=3.11"
+
+[project.scripts]
+ninja = "ninja:main"

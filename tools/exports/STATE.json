@@ -1,0 +1,13 @@
+{
+  "framework": "Ninja",
+  "device": "Lenovo Legion Tab Y700 (2023) / Termux + PRoot Ubuntu 24.04 ARM64",
+  "last_sealed_run": "20261223_100249",
+  "last_archive": "/root/tools/archives/20261223_100249.tar.gz.enc",
+  "last_sha256": "3f81331d19ae2d1fba05c2a94fd9835ba7187ec0fa65a287dd96a91640f55491",
+  "last_pruned": [
+    "20261223_094137",
+    "20261223_094417",
+    "20261223_095009"
+  ],
+  "policy": "max-reliability, strict-scope, idempotent-feed, report-before-seal, sha256-gated-prune"
+}

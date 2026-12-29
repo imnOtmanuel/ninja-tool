@@ -1,0 +1,11 @@
+{
+  "allowed_hosts": [
+    "example.com"
+  ],
+  "denied_hosts": [],
+  "ports": [
+    80,
+    443
+  ],
+  "notes": "example scope \u2014 replace with your authorized target"
+}

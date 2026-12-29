@@ -1,0 +1,41 @@
+{
+  "count": 6,
+  "archives": [
+    {
+      "archive": "20261223_093145.tar.gz.enc",
+      "bytes": 800,
+      "sha256_sidecar": "8788c008d50bf3988cae76b60793ad19f00201dc56d0a77e7aa63863ba0b22d3  20261223_093145.tar.gz.enc",
+      "sha256_actual": "8788c008d50bf3988cae76b60793ad19f00201dc56d0a77e7aa63863ba0b22d3"
+    },
+    {
+      "archive": "20261223_094137.tar.gz.enc",
+      "bytes": 1136,
+      "sha256_sidecar": "98cadfa4f64bf0e455238468ef99648a24c9ecfd6a70ceeafc13bda873f2ed0f  20261223_094137.tar.gz.enc",
+      "sha256_actual": "98cadfa4f64bf0e455238468ef99648a24c9ecfd6a70ceeafc13bda873f2ed0f"
+    },
+    {
+      "archive": "20261223_094417.tar.gz.enc",
+      "bytes": 1136,
+      "sha256_sidecar": "b27af7f73653d001eb4cde7b377e48f3159ccf266e076528847f5cbc697ffd87  20261223_094417.tar.gz.enc",
+      "sha256_actual": "b27af7f73653d001eb4cde7b377e48f3159ccf266e076528847f5cbc697ffd87"
+    },
+    {
+      "archive": "20261223_095009.tar.gz.enc",
+      "bytes": 1120,
+      "sha256_sidecar": "35f35d58ae03663417385b6f560a55396cc4f592ab67a00d5f5c62a9a7f83927  20261223_095009.tar.gz.enc",
+      "sha256_actual": "35f35d58ae03663417385b6f560a55396cc4f592ab67a00d5f5c62a9a7f83927"
+    },
+    {
+      "archive": "20261223_100249.tar.gz.enc",
+      "bytes": 1120,
+      "sha256_sidecar": "3f81331d19ae2d1fba05c2a94fd9835ba7187ec0fa65a287dd96a91640f55491  20261223_100249.tar.gz.enc",
+      "sha256_actual": "3f81331d19ae2d1fba05c2a94fd9835ba7187ec0fa65a287dd96a91640f55491"
+    },
+    {
+      "archive": "20261223_101204_passive.tar.gz.enc",
+      "bytes": 800,
+      "sha256_sidecar": "d11c32d0b7e73e4774f25acbe6b15bc9363d30936af038726fb3e26053183691  /root/tools/archives/20261223_101204_passive.tar.gz.enc",
+      "sha256_actual": "d11c32d0b7e73e4774f25acbe6b15bc9363d30936af038726fb3e26053183691"
+    }
+  ]
+}
