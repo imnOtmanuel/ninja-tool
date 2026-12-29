@@ -76,6 +76,11 @@ def _enrich_result(res, module_name):
 
 
 def load_scope(path: Path) -> set[str]:
+    path = Path(path)
+    if not path.exists():
+        fallback = Path(__file__).resolve().parents[1] / "config" / "scope.json.example"
+        if fallback.exists():
+            path = fallback
     data = json.loads(path.read_text(encoding="utf-8"))
     return {h.lower() for h in data.get("allowed_hosts", [])}
 
